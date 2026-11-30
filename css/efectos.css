@@ -1,0 +1,61 @@
+/* ========== ANIMACIONES DE ENTRADA ========== */
+@keyframes subir {
+  from { opacity: 0; transform: translateY(30px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+@keyframes pulso {
+  0%   { box-shadow: 0 0 0 0 rgba(37, 211, 102, .6); }
+  70%  { box-shadow: 0 0 0 18px rgba(37, 211, 102, 0); }
+  100% { box-shadow: 0 0 0 0 rgba(37, 211, 102, 0); }
+}
+@keyframes entrar {
+  from { opacity: 0; transform: translateY(20px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+/* Portada: aparece escalonado */
+.aparecer { animation: subir .9s ease both; }
+.hero-contenido .aparecer:nth-child(1) { animation-delay: .1s; }
+.hero-contenido .aparecer:nth-child(2) { animation-delay: .3s; }
+.hero-contenido .aparecer:nth-child(3) { animation-delay: .5s; }
+.hero-contenido .aparecer:nth-child(4) { animation-delay: .7s; }
+
+/* Aparecer al hacer scroll (la clase 'revelar' la agrega main.js) */
+.revelar { opacity: 0; }
+.revelar.visible { opacity: 1; animation: subir .7s ease; }
+
+/* ========== HOVER ========== */
+.elevar { transition: transform .3s ease, box-shadow .3s ease; }
+.elevar:hover { transform: translateY(-8px); box-shadow: 0 14px 28px rgba(0,0,0,.18); }
+
+.tarjeta img, .producto img { transition: transform .5s ease; }
+.tarjeta:hover img, .producto:hover img { transform: scale(1.06); }
+.tarjeta, .producto { overflow: hidden; }
+
+.btn { transition: transform .25s ease, background .25s ease, color .25s ease, box-shadow .25s ease; }
+.btn:hover { transform: translateY(-3px); box-shadow: 0 8px 18px rgba(0,0,0,.25); }
+.btn-principal:hover { background: #FFB300; }
+.btn-secundario:hover { background: var(--blanco); color: var(--verde-oscuro); }
+.btn-pequeno:hover { background: var(--verde-oscuro); }
+
+.menu a { transition: background .25s, color .25s; }
+.filtro { transition: all .25s ease; }
+.img-redonda { transition: transform .4s ease; }
+.img-redonda:hover { transform: scale(1.03) rotate(-.5deg); }
+
+/* ========== WHATSAPP ========== */
+.whatsapp-flotante { animation: pulso 2s infinite; transition: transform .3s; }
+.whatsapp-flotante:hover { transform: scale(1.12); }
+
+/* ========== FILTROS (ocultar con animación) ========== */
+.producto.oculto, .mes.oculto { display: none; }
+.producto:not(.oculto), .mes:not(.oculto) { animation: entrar .4s ease; }
+
+/* ========== RESULTADO DE LA CALCULADORA ========== */
+.resultado-animado { animation: entrar .5s ease; }
+
+/* Respeta a quien prefiere menos animaciones */
+@media (prefers-reduced-motion: reduce) {
+  * { animation: none !important; transition: none !important; }
+  .revelar { opacity: 1; }
+}

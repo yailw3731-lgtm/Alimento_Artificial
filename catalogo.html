@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Catálogo y precios | Forraje Andino</title>
+  <meta name="description" content="Catálogo de alimento artificial para ganado con precios en bolivianos: forraje hidropónico, bloques multinutricionales e insumos.">
+  <link rel="stylesheet" href="css/estilos.css">
+  <link rel="stylesheet" href="css/efectos.css">
+  <link rel="stylesheet" href="css/extras.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+
+  <header class="navbar">
+    <div class="contenedor nav-contenido">
+      <a href="index.html" class="logo">
+        <img src="img/logo.jfif" alt="Logo Forraje Andino">
+        <span>Forraje Andino</span>
+      </a>
+      <button class="menu-toggle" aria-label="Abrir menú">☰</button>
+      <nav class="menu">
+        <a href="index.html">Inicio</a>
+        <a href="productos.html">Productos</a>
+        <a href="catalogo.html" class="activo">Catálogo</a>
+        <a href="calendario.html">Calendario</a>
+        <a href="mercado.html">Mercado</a>
+        <a href="competencia.html">Competencia</a>
+        <a href="calculadora.html">Calculadora</a>
+        <a href="nosotros.html">Nosotros</a>
+        <a href="contacto.html">Contacto</a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="banner-pagina">
+    <div class="contenedor">
+      <h1>Catálogo y precios</h1>
+      <p>Precios en bolivianos (Bs). Valores referenciales para presentación académica.</p>
+    </div>
+  </section>
+
+  <section class="seccion">
+    <div class="contenedor">
+
+      <div class="filtros">
+        <button class="filtro activo" data-filtro="todos">Todos</button>
+        <button class="filtro" data-filtro="forraje">Forraje hidropónico</button>
+        <button class="filtro" data-filtro="bloques">Bloques</button>
+        <button class="filtro" data-filtro="insumos">Insumos</button>
+        <input type="search" id="buscador" class="buscador" placeholder="Buscar producto...">
+      </div>
+
+      <div class="catalogo-grid" id="listaProductos">
+
+        <article class="producto elevar" data-categoria="forraje" data-nombre="forraje verde hidroponico cebada 10 kg">
+          <img src="img/img8.jfif" alt="Forraje hidropónico de cebada 10 kg">
+          <div class="producto-info">
+            <span class="insignia">Forraje hidropónico</span>
+            <h3>FVH de cebada · 10 kg</h3>
+            <p>Fresco, en malla transpirable. Ideal para vacas lecheras en época seca.</p>
+            <p class="precio">Bs 22 <small>(Bs 2,20/kg)</small></p>
+            <a class="btn btn-pequeno" href="https://wa.me/59170000000?text=Quiero%20pedir%20FVH%20de%20cebada%2010%20kg" target="_blank" rel="noopener">Pedir por WhatsApp</a>
+          </div>
+        </article>
+
+        <article class="producto elevar" data-categoria="forraje" data-nombre="forraje verde hidroponico cebada 20 kg">
+          <img src="img/img9.jfif" alt="Forraje hidropónico de cebada 20 kg">
+          <div class="producto-info">
+            <span class="insignia">Forraje hidropónico</span>
+            <h3>FVH de cebada · 20 kg</h3>
+            <p>Presentación para hatos medianos. Descuento por volumen.</p>
+            <p class="precio">Bs 42 <small>(Bs 2,10/kg)</small></p>
+            <a class="btn btn-pequeno" href="https://wa.me/59170000000?text=Quiero%20pedir%20FVH%20de%20cebada%2020%20kg" target="_blank" rel="noopener">Pedir por WhatsApp</a>
+          </div>
+        </article>
+
+        <article class="producto elevar" data-categoria="bloques" data-nombre="bloque multinutricional 5 kg">
+          <img src="img/img10.jfif" alt="Bloque multinutricional 5 kg">
+          <div class="producto-info">
+            <span class="insignia">Bloques</span>
+            <h3>Bloque multinutricional · 5 kg</h3>
+            <p>Energía, proteína y minerales. Ovinos, llamas y bovinos.</p>
+            <p class="precio">Bs 22,50 <small>(Bs 4,50/kg)</small></p>
+            <a class="btn btn-pequeno" href="https://wa.me/59170000000?text=Quiero%20pedir%20bloque%20multinutricional%205%20kg" target="_blank" rel="noopener">Pedir por WhatsApp</a>
+          </div>
+        </article>
+
+        <article class="producto elevar" data-categoria="bloques" data-nombre="bloque multinutricional 10 kg">
+          <img src="img/img11.jfif" alt="Bloque multinutricional 10 kg">
+          <div class="producto-info">
+            <span class="insignia">Bloques</span>
+            <h3>Bloque multinutricional · 10 kg</h3>
+            <p>Mayor duración. Rinde para varios animales por semanas.</p>
+            <p class="precio">Bs 43 <small>(Bs 4,30/kg)</small></p>
+            <a class="btn btn-pequeno" href="https://wa.me/59170000000?text=Quiero%20pedir%20bloque%20multinutricional%2010%20kg" target="_blank" rel="noopener">Pedir por WhatsApp</a>
+          </div>
+        </article>
+
+        <article class="producto elevar" data-categoria="insumos" data-nombre="afrecho de trigo quintal">
+          <img src="img/img12.jfif" alt="Afrecho de trigo">
+          <div class="producto-info">
+            <span class="insignia">Insumos</span>
+            <h3>Afrecho de trigo · quintal</h3>
+            <p>Subproducto de molinería. Fibra y energía para raciones.</p>
+            <p class="precio">Bs 90 <small>(46 kg)</small></p>
+            <a class="btn btn-pequeno" href="https://wa.me/59170000000?text=Quiero%20pedir%20afrecho%20de%20trigo" target="_blank" rel="noopener">Pedir por WhatsApp</a>
+          </div>
+        </article>
+
+        <article class="producto elevar" data-categoria="insumos" data-nombre="melaza 20 litros">
+          <img src="img/img13.jfif" alt="Melaza de caña">
+          <div class="producto-info">
+            <span class="insignia">Insumos</span>
+            <h3>Melaza de caña · 20 L</h3>
+            <p>Fuente de energía y palatabilidad para mezclas y bloques.</p>
+            <p class="precio">Bs 60 <small>(20 litros)</small></p>
+            <a class="btn btn-pequeno" href="https://wa.me/59170000000?text=Quiero%20pedir%20melaza%2020%20L" target="_blank" rel="noopener">Pedir por WhatsApp</a>
+          </div>
+        </article>
+
+        <article class="producto elevar" data-categoria="insumos" data-nombre="sales minerales 25 kg">
+          <img src="img/img14.jfif" alt="Sales minerales para ganado">
+          <div class="producto-info">
+            <span class="insignia">Insumos</span>
+            <h3>Sales minerales · 25 kg</h3>
+            <p>Calcio, fósforo y oligoelementos para fertilidad y crecimiento.</p>
+            <p class="precio">Bs 150 <small>(25 kg)</small></p>
+            <a class="btn btn-pequeno" href="https://wa.me/59170000000?text=Quiero%20pedir%20sales%20minerales%2025%20kg" target="_blank" rel="noopener">Pedir por WhatsApp</a>
+          </div>
+        </article>
+
+        <article class="producto elevar" data-categoria="forraje" data-nombre="ensilaje de avena 20 kg">
+          <img src="img/img15.jfif" alt="Ensilaje de avena">
+          <div class="producto-info">
+            <span class="insignia">Forraje conservado</span>
+            <h3>Ensilaje de avena · 20 kg</h3>
+            <p>Forraje conservado para la época crítica. Reserva por encargo.</p>
+            <p class="precio">Bs 30 <small>(Bs 1,50/kg)</small></p>
+            <a class="btn btn-pequeno" href="https://wa.me/59170000000?text=Quiero%20pedir%20ensilaje%20de%20avena" target="_blank" rel="noopener">Pedir por WhatsApp</a>
+          </div>
+        </article>
+
+      </div>
+
+      <p class="sin-resultados" id="sinResultados" hidden>No se encontraron productos con esa búsqueda.</p>
+
+      <div class="aviso">
+        <strong>Descuentos por volumen:</strong> 5 % desde 100 kg por pedido · 10 % con contrato de suministro mensual. Entrega programada en El Alto, Viacha, Batallas y Achacachi.
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="contenedor footer-grid">
+      <div><h4>Forraje Andino</h4><p>Proyecto académico de Taller de Ideas · INCOS El Alto · Gestión 2026.</p></div>
+      <div><h4>Páginas</h4><a href="productos.html">Productos</a><a href="catalogo.html">Catálogo</a><a href="calendario.html">Calendario</a><a href="calculadora.html">Calculadora</a></div>
+      <div><h4>Contacto</h4><p>El Alto, La Paz, Bolivia</p><a href="contacto.html">Escríbenos</a></div>
+    </div>
+    <p class="footer-copy">© 2026 Forraje Andino. Precios referenciales para fines educativos.</p>
+  </footer>
+
+  <a class="whatsapp-flotante" href="https://wa.me/59170000000?text=Hola,%20quiero%20informaci%C3%B3n%20sobre%20forraje%20para%20mi%20ganado" target="_blank" rel="noopener" aria-label="Escribir por WhatsApp">💬</a>
+
+  <script src="js/main.js"></script>
+  <script src="js/catalogo.js"></script>
+</body>
+</html>

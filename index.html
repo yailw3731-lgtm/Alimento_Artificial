@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Forraje Andino | Alimentación artificial para ganado en Bolivia</title>
+  <meta name="description" content="Forraje verde hidropónico y bloques multinutricionales para ganado en El Alto y La Paz, Bolivia.">
+  <link rel="stylesheet" href="css/estilos.css">
+  <link rel="stylesheet" href="css/efectos.css">
+  <link rel="stylesheet" href="css/extras.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+
+  <header class="navbar">
+    <div class="contenedor nav-contenido">
+      <a href="index.html" class="logo">
+        <img src="img/logo.jfif" alt="Logo Forraje Andino">
+        <span>Forraje Andino</span>
+      </a>
+      <button class="menu-toggle" aria-label="Abrir menú">☰</button>
+      <nav class="menu">
+        <a href="index.html" class="activo">Inicio</a>
+        <a href="productos.html">Productos</a>
+        <a href="catalogo.html">Catálogo</a>
+        <a href="calendario.html">Calendario</a>
+        <a href="mercado.html">Mercado</a>
+        <a href="competencia.html">Competencia</a>
+        <a href="calculadora.html">Calculadora</a>
+        <a href="nosotros.html">Nosotros</a>
+        <a href="contacto.html">Contacto</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- PORTADA -->
+  <section class="hero">
+    <div class="contenedor hero-contenido">
+      <p class="etiqueta aparecer">El Alto · La Paz · Bolivia</p>
+      <h1 class="aparecer">Que tu ganado nunca se quede sin alimento</h1>
+      <p class="hero-texto aparecer">Forraje verde hidropónico y bloques multinutricionales hechos con granos y subproductos bolivianos, para la época seca y las heladas del altiplano.</p>
+      <div class="hero-botones aparecer">
+        <a href="catalogo.html" class="btn btn-principal">Ver catálogo</a>
+        <a href="calendario.html" class="btn btn-secundario">Ver meses críticos</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- CIFRAS -->
+  <section class="cifras">
+    <div class="contenedor cifras-grid">
+      <div class="cifra">
+        <span class="numero" data-contador="68" data-sufijo="%">0</span>
+        <p>de productores del altiplano norte reporta escasez crítica de forraje entre junio y octubre</p>
+      </div>
+      <div class="cifra">
+        <span class="numero" data-contador="80" data-sufijo="%">0</span>
+        <p>de los ganaderos encuestados no conoce el forraje hidropónico ni los bloques</p>
+      </div>
+      <div class="cifra">
+        <span class="numero" data-contador="85" data-sufijo="%">0</span>
+        <p>compraría alternativas de alimentación artificial a precio accesible</p>
+      </div>
+      <div class="cifra">
+        <span class="numero" data-contador="12" data-sufijo=" días">0</span>
+        <p>es el ciclo para cosechar forraje hidropónico, sin depender de la lluvia</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROBLEMA Y SOLUCIÓN -->
+  <section class="seccion">
+    <div class="contenedor">
+      <h2 class="titulo-seccion">El problema y nuestra solución</h2>
+      <p class="subtitulo-seccion">Sequías, heladas y pastos secos con poca proteína golpean a la ganadería del altiplano cada año.</p>
+      <div class="tarjetas-3">
+        <article class="tarjeta elevar">
+          <img src="img/sequia.jfif" alt="Pradera seca en el altiplano">
+          <h3>El problema</h3>
+          <p>Entre mayo y noviembre el pasto pierde valor nutritivo. Baja la leche, el ganado pierde peso y muchos productores venden animales a bajo precio.</p>
+        </article>
+        <article class="tarjeta elevar">
+          <img src="img/img3.jfif" alt="Bandejas de forraje verde hidropónico">
+          <h3>Forraje verde hidropónico</h3>
+          <p>Cebada germinada en 12 días, sin suelo y con poca agua. Alimento verde, fresco y digestible, incluso en pleno invierno.</p>
+        </article>
+        <article class="tarjeta elevar">
+          <img src="img/img4.jfif" alt="Bloques multinutricionales">
+          <h3>Bloques multinutricionales</h3>
+          <p>Melaza, afrecho, urea y minerales compactados. El animal los consume lentamente y aprovecha mejor los pastos secos.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- GRÁFICO RESUMEN -->
+  <section class="seccion seccion-clara">
+    <div class="contenedor">
+      <h2 class="titulo-seccion">¿Cuándo falta más el alimento?</h2>
+      <p class="subtitulo-seccion">Nivel de escasez de forraje en el altiplano paceño, mes por mes (estimación del equipo).</p>
+      <div class="caja-grafico">
+        <canvas id="graficoResumen" height="110"></canvas>
+      </div>
+      <p class="nota">Nivel 1 = abundante · Nivel 5 = escasez crítica. <a href="calendario.html">Ver el detalle de cada mes →</a></p>
+    </div>
+  </section>
+
+  <!-- LLAMADO A LA ACCIÓN -->
+  <section class="cta">
+    <div class="contenedor">
+      <h2>Prepárate antes de que llegue la época seca</h2>
+      <p>Pedidos semanales, descuentos por volumen y entrega en El Alto, Viacha, Batallas y Achacachi.</p>
+      <a href="contacto.html" class="btn btn-principal">Hacer un pedido</a>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="contenedor footer-grid">
+      <div>
+        <h4>Forraje Andino</h4>
+        <p>Proyecto académico de Taller de Ideas · INCOS El Alto · Gestión 2026.</p>
+      </div>
+      <div>
+        <h4>Páginas</h4>
+        <a href="productos.html">Productos</a>
+        <a href="catalogo.html">Catálogo</a>
+        <a href="calendario.html">Calendario</a>
+        <a href="calculadora.html">Calculadora</a>
+      </div>
+      <div>
+        <h4>Contacto</h4>
+        <p>El Alto, La Paz, Bolivia</p>
+        <a href="contacto.html">Escríbenos</a>
+      </div>
+    </div>
+    <p class="footer-copy">© 2026 Forraje Andino. Precios referenciales para fines educativos.</p>
+  </footer>
+
+  <a class="whatsapp-flotante" href="https://wa.me/59170000000?text=Hola,%20quiero%20informaci%C3%B3n%20sobre%20forraje%20para%20mi%20ganado" target="_blank" rel="noopener" aria-label="Escribir por WhatsApp">💬</a>
+
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/graficos.js"></script>
+</body>
+</html>

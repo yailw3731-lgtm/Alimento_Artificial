@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Calendario de escasez | Forraje Andino</title>
+  <meta name="description" content="Gráficos y calendario mes a mes de la escasez de forraje en el altiplano paceño, Bolivia.">
+  <link rel="stylesheet" href="css/estilos.css">
+  <link rel="stylesheet" href="css/efectos.css">
+  <link rel="stylesheet" href="css/extras.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+
+  <header class="navbar">
+    <div class="contenedor nav-contenido">
+      <a href="index.html" class="logo">
+        <img src="img/logo.jfif" alt="Logo Forraje Andino">
+        <span>Forraje Andino</span>
+      </a>
+      <button class="menu-toggle" aria-label="Abrir menú">☰</button>
+      <nav class="menu">
+        <a href="index.html">Inicio</a>
+        <a href="productos.html">Productos</a>
+        <a href="catalogo.html">Catálogo</a>
+        <a href="calendario.html" class="activo">Calendario</a>
+        <a href="mercado.html">Mercado</a>
+        <a href="competencia.html">Competencia</a>
+        <a href="calculadora.html">Calculadora</a>
+        <a href="nosotros.html">Nosotros</a>
+        <a href="contacto.html">Contacto</a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="banner-pagina">
+    <div class="contenedor">
+      <h1>Calendario de escasez de forraje</h1>
+      <p>Qué pasa cada mes en el altiplano paceño y qué alimento conviene usar.</p>
+    </div>
+  </section>
+
+  <!-- GRÁFICOS -->
+  <section class="seccion">
+    <div class="contenedor">
+      <h2 class="titulo-seccion">Los 12 meses de un vistazo</h2>
+      <p class="subtitulo-seccion">Mueve los controles y mira cómo cambian la escasez, la producción de pasto y la leche perdida, mes por mes.</p>
+
+      <div class="simulador">
+
+        <aside class="panel-control">
+          <h3>Controles</h3>
+          <p class="nota">Todo se actualiza al instante mientras mueves los deslizadores.</p>
+
+          <h4>1. ¿Qué alimento artificial usamos?</h4>
+          <div class="escenarios">
+            <button type="button" class="escenario activo" data-escenario="ninguno">Sin alimento artificial</button>
+            <button type="button" class="escenario" data-escenario="fvh">Con forraje hidropónico</button>
+            <button type="button" class="escenario" data-escenario="fvh-bloques">FVH + bloques</button>
+            <button type="button" class="escenario" data-escenario="completo">FVH + bloques + ensilaje</button>
+          </div>
+
+          <h4>2. ¿Qué parte del hato lo recibe?</h4>
+          <label for="cobertura">Cobertura: <strong id="valorCobertura">100%</strong></label>
+          <input type="range" id="cobertura" min="0" max="100" step="5" value="100">
+
+          <h4>3. Pasto natural disponible por mes</h4>
+          <p class="nota">Sube o baja el pasto de un mes (por ejemplo, si llueve más o cae una helada).</p>
+          <div id="slidersMeses" class="sliders-meses"></div>
+
+          <button type="button" class="btn btn-pequeno" id="btnReiniciar">Volver a los valores iniciales</button>
+        </aside>
+
+        <div class="panel-graficos">
+          <div class="kpis" id="kpis"></div>
+
+          <div class="caja-grafico">
+            <h3>Nivel de escasez por mes</h3>
+            <canvas id="graficoMeses" height="140"></canvas>
+          </div>
+          <div class="caja-grafico">
+            <h3>Producción de forraje disponible (% de lo que necesita el ganado)</h3>
+            <canvas id="graficoDisponibilidad" height="140"></canvas>
+          </div>
+          <div class="caja-grafico">
+            <h3>Temperatura mínima aproximada en El Alto (°C)</h3>
+            <canvas id="graficoTemperatura" height="120"></canvas>
+          </div>
+        </div>
+
+      </div>
+
+      <div class="leyenda">
+        <span><i class="punto verde"></i> Abundante (1-2)</span>
+        <span><i class="punto amarillo"></i> Atención (3)</span>
+        <span><i class="punto naranja"></i> Escasez alta (4)</span>
+        <span><i class="punto rojo"></i> Crítico (5)</span>
+      </div>
+      <p class="nota">Cómo se calcula: nivel de escasez = 1 + 4 × (1 − forraje disponible). El pasto natural de cada mes es una estimación del equipo basada en la monografía (escasez entre mayo y noviembre, pico de junio a octubre). El aporte del alimento artificial (FVH 25 puntos, con bloques 45, con ensilaje 60) y la leche perdida (hasta 1,8 L por vaca al día) son supuestos del equipo, no datos oficiales.</p>
+    </div>
+  </section>
+
+  <!-- FICHAS POR MES -->
+  <section class="seccion seccion-clara">
+    <div class="contenedor">
+      <h2 class="titulo-seccion">Mes por mes</h2>
+      <div class="filtros">
+        <button class="filtro activo" data-mes-filtro="todos">Todos</button>
+        <button class="filtro" data-mes-filtro="critico">Críticos</button>
+        <button class="filtro" data-mes-filtro="preparacion">Preparación</button>
+      </div>
+
+      <div class="meses-grid">
+
+        <article class="mes nivel-2 preparacion elevar" data-nivel="2" data-mes="Enero">
+          <h3>Enero</h3>
+          <span class="badge">Nivel 2 · Prepararse</span>
+          <p>Época de lluvias: hay pasto, pero también riesgo de granizo y exceso de agua. Momento ideal para comprar insumos y preparar ensilaje.</p>
+          <p class="recomienda"><strong>Conviene:</strong> ensilaje y compra anticipada de afrecho y melaza.</p>
+        </article>
+
+        <article class="mes nivel-1 preparacion elevar" data-nivel="1" data-mes="Febrero">
+          <h3>Febrero</h3>
+          <span class="badge">Nivel 1 · Abundante</span>
+          <p>Pico de pasto verde. Se puede almacenar forraje conservado para el invierno.</p>
+          <p class="recomienda"><strong>Conviene:</strong> ensilar avena y cebada.</p>
+        </article>
+
+        <article class="mes nivel-1 preparacion elevar" data-nivel="1" data-mes="Marzo">
+          <h3>Marzo</h3>
+          <span class="badge">Nivel 1 · Abundante</span>
+          <p>Final de lluvias. Cosecha de cereales y disponibilidad de rastrojos y subproductos.</p>
+          <p class="recomienda"><strong>Conviene:</strong> contratos de suministro para la época seca.</p>
+        </article>
+
+        <article class="mes nivel-2 elevar" data-nivel="2" data-mes="Abril">
+          <h3>Abril</h3>
+          <span class="badge">Nivel 2 · Buena</span>
+          <p>Empieza a bajar la humedad. El pasto aún es aceptable.</p>
+          <p class="recomienda"><strong>Conviene:</strong> reservar bloques y minerales.</p>
+        </article>
+
+        <article class="mes nivel-3 elevar" data-nivel="3" data-mes="Mayo">
+          <h3>Mayo</h3>
+          <span class="badge">Nivel 3 · Atención</span>
+          <p>Comienza la época seca. El pasto pierde proteína.</p>
+          <p class="recomienda"><strong>Conviene:</strong> iniciar bloques multinutricionales.</p>
+        </article>
+
+        <article class="mes nivel-4 critico elevar" data-nivel="4" data-mes="Junio">
+          <h3>Junio</h3>
+          <span class="badge">Nivel 4 · Escasez alta</span>
+          <p>Llegan las heladas. Baja la producción lechera y el ganado pierde peso.</p>
+          <p class="recomienda"><strong>Conviene:</strong> FVH diario más bloques.</p>
+        </article>
+
+        <article class="mes nivel-5 critico elevar" data-nivel="5" data-mes="Julio">
+          <h3>Julio</h3>
+          <span class="badge">Nivel 5 · Crítico</span>
+          <p>Mes más frío. Pastos secos y bofedales congelados.</p>
+          <p class="recomienda"><strong>Conviene:</strong> FVH, bloques y ensilaje de reserva.</p>
+        </article>
+
+        <article class="mes nivel-5 critico elevar" data-nivel="5" data-mes="Agosto">
+          <h3>Agosto</h3>
+          <span class="badge">Nivel 5 · Crítico</span>
+          <p>Vientos fuertes y sequedad. Los precios del forraje suben por especulación.</p>
+          <p class="recomienda"><strong>Conviene:</strong> pedidos programados semanales.</p>
+        </article>
+
+        <article class="mes nivel-5 critico elevar" data-nivel="5" data-mes="Septiembre">
+          <h3>Septiembre</h3>
+          <span class="badge">Nivel 5 · Crítico</span>
+          <p>Fin de la época seca: el pasto está agotado y la demanda de alimento es máxima.</p>
+          <p class="recomienda"><strong>Conviene:</strong> FVH y alimento balanceado local.</p>
+        </article>
+
+        <article class="mes nivel-4 critico elevar" data-nivel="4" data-mes="Octubre">
+          <h3>Octubre</h3>
+          <span class="badge">Nivel 4 · Escasez alta</span>
+          <p>Siguen faltando pastos. Las vacas recién paridas necesitan más proteína.</p>
+          <p class="recomienda"><strong>Conviene:</strong> FVH y minerales.</p>
+        </article>
+
+        <article class="mes nivel-4 elevar" data-nivel="4" data-mes="Noviembre">
+          <h3>Noviembre</h3>
+          <span class="badge">Nivel 4 · Escasez alta</span>
+          <p>Primeras lluvias, pero el pasto todavía no rebrota.</p>
+          <p class="recomienda"><strong>Conviene:</strong> mantener suplementación hasta que crezca el pasto.</p>
+        </article>
+
+        <article class="mes nivel-3 elevar" data-nivel="3" data-mes="Diciembre">
+          <h3>Diciembre</h3>
+          <span class="badge">Nivel 3 · Atención</span>
+          <p>El pasto rebrota. Es momento de reducir la suplementación de forma gradual.</p>
+          <p class="recomienda"><strong>Conviene:</strong> reducir FVH y planificar el ensilaje de enero.</p>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <section class="cta">
+    <div class="contenedor">
+      <h2>No esperes a julio para comprar</h2>
+      <p>Reserva tu suministro con anticipación y asegura precio y entrega.</p>
+      <a href="contacto.html" class="btn btn-principal">Reservar ahora</a>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="contenedor footer-grid">
+      <div><h4>Forraje Andino</h4><p>Proyecto académico de Taller de Ideas · INCOS El Alto · Gestión 2026.</p></div>
+      <div><h4>Páginas</h4><a href="productos.html">Productos</a><a href="catalogo.html">Catálogo</a><a href="calendario.html">Calendario</a><a href="calculadora.html">Calculadora</a></div>
+      <div><h4>Contacto</h4><p>El Alto, La Paz, Bolivia</p><a href="contacto.html">Escríbenos</a></div>
+    </div>
+    <p class="footer-copy">© 2026 Forraje Andino. Precios referenciales para fines educativos.</p>
+  </footer>
+
+  <a class="whatsapp-flotante" href="https://wa.me/59170000000?text=Hola,%20quiero%20informaci%C3%B3n%20sobre%20forraje%20para%20mi%20ganado" target="_blank" rel="noopener" aria-label="Escribir por WhatsApp">💬</a>
+
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/graficos.js"></script>
+</body>
+</html>

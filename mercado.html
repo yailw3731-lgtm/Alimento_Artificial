@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Estudio de mercado | Forraje Andino</title>
+  <meta name="description" content="Resultados de la encuesta y entrevistas a productores ganaderos de El Alto y La Paz sobre alimentación artificial.">
+  <link rel="stylesheet" href="css/estilos.css">
+  <link rel="stylesheet" href="css/efectos.css">
+  <link rel="stylesheet" href="css/extras.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+
+  <header class="navbar">
+    <div class="contenedor nav-contenido">
+      <a href="index.html" class="logo">
+        <img src="img/logo.jfif" alt="Logo Forraje Andino">
+        <span>Forraje Andino</span>
+      </a>
+      <button class="menu-toggle" aria-label="Abrir menú">☰</button>
+      <nav class="menu">
+        <a href="index.html">Inicio</a>
+        <a href="productos.html">Productos</a>
+        <a href="catalogo.html">Catálogo</a>
+        <a href="calendario.html">Calendario</a>
+        <a href="mercado.html" class="activo">Mercado</a>
+        <a href="competencia.html">Competencia</a>
+        <a href="calculadora.html">Calculadora</a>
+        <a href="nosotros.html">Nosotros</a>
+        <a href="contacto.html">Contacto</a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="banner-pagina">
+    <div class="contenedor">
+      <h1>Estudio de mercado</h1>
+      <p>Qué piensan los ganaderos de El Alto y La Paz sobre el alimento artificial.</p>
+    </div>
+  </section>
+
+  <section class="seccion">
+    <div class="contenedor">
+      <h2 class="titulo-seccion">Resultados de la encuesta</h2>
+      <p class="subtitulo-seccion">Muestra piloto de 20 productores ganaderos de El Alto y zonas aledañas.</p>
+
+      <div class="cifras-grid">
+        <div class="cifra cifra-clara"><span class="numero" data-contador="80" data-sufijo="%">0</span><p>no conoce alternativas de alimentación artificial</p></div>
+        <div class="cifra cifra-clara"><span class="numero" data-contador="90" data-sufijo="%">0</span><p>desconoce las propiedades nutricionales del FVH y los bloques</p></div>
+        <div class="cifra cifra-clara"><span class="numero" data-contador="65" data-sufijo="%">0</span><p>sufre pérdidas por heladas y sequía al producir forraje propio</p></div>
+        <div class="cifra cifra-clara"><span class="numero" data-contador="85" data-sufijo="%">0</span><p>estaría dispuesto a comprar a precio accesible</p></div>
+      </div>
+
+      <div class="grid-graficos">
+        <div class="caja-grafico">
+          <h3>¿Conoce alternativas de alimentación artificial?</h3>
+          <canvas id="graficoConocimiento" height="180"></canvas>
+        </div>
+        <div class="caja-grafico">
+          <h3>¿Estaría dispuesto a comprarlas?</h3>
+          <canvas id="graficoCompra" height="180"></canvas>
+        </div>
+      </div>
+
+      <p class="nota">Interpretación: hay poco conocimiento previo, pero la necesidad es alta y la disposición de compra también. Por eso la propuesta incluye demostraciones y muestras gratuitas.</p>
+    </div>
+  </section>
+
+  <section class="seccion seccion-clara">
+    <div class="contenedor">
+      <h2 class="titulo-seccion">Lo que dicen los entrevistados</h2>
+      <div class="tarjetas-3">
+        <blockquote class="cita elevar">
+          <p>"En época seca nos quedamos sin pasto verde y el ganado baja mucho su producción de leche."</p>
+          <cite>Productor lechero, Entrevistado 1</cite>
+        </blockquote>
+        <blockquote class="cita elevar">
+          <p>"Sería ideal poder hacer pedidos semanales programados durante los meses de invierno y primavera."</p>
+          <cite>Productor lechero, Entrevistado 2</cite>
+        </blockquote>
+        <blockquote class="cita elevar">
+          <p>"Tiene mucho potencial comercial si se mantiene un suministro constante y precios competitivos."</p>
+          <cite>Comerciante mayorista de insumos, Entrevistado 3</cite>
+        </blockquote>
+      </div>
+    </div>
+  </section>
+
+  <section class="seccion">
+    <div class="contenedor">
+      <h2 class="titulo-seccion">Dónde venderemos</h2>
+      <div class="tarjetas-3">
+        <div class="tarjeta elevar"><h3>Ferias agropecuarias</h3><p>Feria de Río Seco (El Alto) y feria dominical de Viacha.</p></div>
+        <div class="tarjeta elevar"><h3>Centros de acopio lechero</h3><p>Achacachi, Batallas y asociaciones de productores de leche.</p></div>
+        <div class="tarjeta elevar"><h3>Venta directa y pedidos</h3><p>Entregas programadas y contratos de suministro mensual por WhatsApp.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="contenedor footer-grid">
+      <div><h4>Forraje Andino</h4><p>Proyecto académico de Taller de Ideas · INCOS El Alto · Gestión 2026.</p></div>
+      <div><h4>Páginas</h4><a href="productos.html">Productos</a><a href="catalogo.html">Catálogo</a><a href="calendario.html">Calendario</a><a href="calculadora.html">Calculadora</a></div>
+      <div><h4>Contacto</h4><p>El Alto, La Paz, Bolivia</p><a href="contacto.html">Escríbenos</a></div>
+    </div>
+    <p class="footer-copy">© 2026 Forraje Andino. Precios referenciales para fines educativos.</p>
+  </footer>
+
+  <a class="whatsapp-flotante" href="https://wa.me/59170000000?text=Hola,%20quiero%20informaci%C3%B3n%20sobre%20forraje%20para%20mi%20ganado" target="_blank" rel="noopener" aria-label="Escribir por WhatsApp">💬</a>
+
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/graficos.js"></script>
+</body>
+</html>

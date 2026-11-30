@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contacto | Forraje Andino</title>
+  <meta name="description" content="Haz tu pedido o consulta de forraje hidropónico y bloques multinutricionales en El Alto, La Paz, Bolivia.">
+  <link rel="stylesheet" href="css/estilos.css">
+  <link rel="stylesheet" href="css/efectos.css">
+  <link rel="stylesheet" href="css/extras.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+
+  <header class="navbar">
+    <div class="contenedor nav-contenido">
+      <a href="index.html" class="logo">
+        <img src="img/logo.jfif" alt="Logo Forraje Andino">
+        <span>Forraje Andino</span>
+      </a>
+      <button class="menu-toggle" aria-label="Abrir menú">☰</button>
+      <nav class="menu">
+        <a href="index.html">Inicio</a>
+        <a href="productos.html">Productos</a>
+        <a href="catalogo.html">Catálogo</a>
+        <a href="calendario.html">Calendario</a>
+        <a href="mercado.html">Mercado</a>
+        <a href="competencia.html">Competencia</a>
+        <a href="calculadora.html">Calculadora</a>
+        <a href="nosotros.html">Nosotros</a>
+        <a href="contacto.html" class="activo">Contacto</a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="banner-pagina">
+    <div class="contenedor">
+      <h1>Contacto y pedidos</h1>
+      <p>Cuéntanos qué necesitas y te respondemos por WhatsApp.</p>
+    </div>
+  </section>
+
+  <section class="seccion">
+    <div class="contenedor dos-columnas">
+
+      <form id="formContacto" class="formulario" novalidate>
+        <h2>Envíanos tu pedido</h2>
+
+        <label for="nombre">Nombre completo</label>
+        <input type="text" id="nombre" placeholder="Tu nombre" required>
+
+        <label for="telefono">Teléfono o WhatsApp</label>
+        <input type="tel" id="telefono" placeholder="7XXXXXXX" required>
+
+        <label for="zona">Zona o provincia</label>
+        <select id="zona" required>
+          <option value="">Selecciona...</option>
+          <option>El Alto</option>
+          <option>Viacha</option>
+          <option>Batallas</option>
+          <option>Achacachi</option>
+          <option>Pucarani</option>
+          <option>Patacamaya</option>
+          <option>Otra zona</option>
+        </select>
+
+        <label for="producto">Producto de interés</label>
+        <select id="producto">
+          <option>Forraje verde hidropónico</option>
+          <option>Bloques multinutricionales</option>
+          <option>Ensilaje</option>
+          <option>Insumos (afrecho, melaza, minerales)</option>
+        </select>
+
+        <label for="destinatario">¿Con quién quieres hablar?</label>
+        <select id="destinatario">
+          <option value="equipo">Cualquiera del equipo</option>
+          <option value="julia">Julia Naomy</option>
+          <option value="jhonatan">Jhonatan William</option>
+          <option value="yahir">Yahir Denilson</option>
+        </select>
+
+        <label for="mensaje">Mensaje</label>
+        <textarea id="mensaje" rows="4" placeholder="Cantidad de animales, tipo de ganado, fecha de entrega..."></textarea>
+
+        <button type="submit" class="btn btn-principal">Enviar por WhatsApp</button>
+        <p class="mensaje-form" id="mensajeForm" aria-live="polite"></p>
+      </form>
+
+      <div class="info-contacto">
+        <h2>Datos de contacto</h2>
+        <ul class="lista-contacto">
+          <li><strong>Ubicación:</strong> El Alto, La Paz, Bolivia</li>
+          <li><strong>Horario:</strong> lunes a sábado, 8:00 a 18:00</li>
+        </ul>
+
+        <div class="mapa">
+          <iframe title="Mapa de El Alto, Bolivia" src="https://www.google.com/maps?q=El+Alto,+Bolivia&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="contenedor footer-grid">
+      <div><h4>Forraje Andino</h4><p>Proyecto académico de Taller de Ideas · INCOS El Alto · Gestión 2026.</p></div>
+      <div><h4>Páginas</h4><a href="productos.html">Productos</a><a href="catalogo.html">Catálogo</a><a href="calendario.html">Calendario</a><a href="calculadora.html">Calculadora</a></div>
+      <div><h4>Contacto</h4><p>El Alto, La Paz, Bolivia</p><a href="contacto.html">Escríbenos</a></div>
+    </div>
+    <p class="footer-copy">© 2026 Forraje Andino. Precios referenciales para fines educativos.</p>
+  </footer>
+
+  <a class="whatsapp-flotante" href="https://wa.me/59170000000?text=Hola,%20quiero%20informaci%C3%B3n%20sobre%20forraje%20para%20mi%20ganado" target="_blank" rel="noopener" aria-label="Escribir por WhatsApp">💬</a>
+
+  <script src="js/main.js"></script>
+  <script src="js/equipo.js"></script>
+  <script src="js/contacto.js"></script>
+</body>
+</html>
