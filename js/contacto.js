@@ -28,7 +28,7 @@ document.addEventListener('DOMContentLoaded', () => {
     }
 
     const equipo = window.EQUIPO || {};
-    const persona = equipo[destinatario ? destinatario.value : 'equipo'] || { corto: 'equipo', whatsapp: '59170000000' };
+    const persona = equipo[destinatario ? destinatario.value : 'equipo'] || { corto: 'equipo', whatsapp: '59163124175' };
 
     const texto =
       `Hola ${persona.corto}, soy ${nombre.value.trim()} (${telefono.value.trim()}) de ${zona.value}.\n` +
